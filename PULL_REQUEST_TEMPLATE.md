@@ -1,3 +1,4 @@
+<!-- markdownlint-disable-file MD041 -->
 <!--- Provide a general summary of your changes in the Title above -->
 
 ## Description
@@ -13,7 +14,7 @@
 <!--- see how your change affects other areas of the code, etc. -->
 <!-- If you are unsure how to add tests, please ask for guidance when you open your PR -->
 
-## Screenshots (if appropriate):
+## Screenshots (if appropriate)
 
 ## Types of changes
 <!--- What types of changes does your code introduce? Put an `x` in all the boxes that apply: -->
@@ -21,7 +22,7 @@
 - [ ] New feature (non-breaking change which adds functionality)
 - [ ] Breaking change (fix or feature that would cause existing functionality to change)
 
-## Checklist:
+## Checklist
 <!--- Go over all the following points, and put an `x` in all the boxes that apply. -->
 <!--- If you're unsure about any of these, don't hesitate to ask. We're here to help! -->
 - [ ] My code follows the code style of this project.
@@ -30,3 +31,4 @@
 - [ ] I have read the **CONTRIBUTING** document.
 - [ ] I have added tests to cover my changes.
 - [ ] All new and existing tests passed.
+- [ ] I've reviewed and tested this change myself, and I've declared any usage of AI tools in the PR description.

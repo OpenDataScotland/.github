@@ -7,9 +7,11 @@ We are a volunteer-led team working to create a directory of all open datasets a
 Looking to learn more about what repositories we have? Check out the information below!
 
 ### [opendata.scot_docs](https://github.com/OpenDataScotland/opendata.scot_docs)
+
 Read our docs at [https://docs.opendata.scot/](https://docs.opendata.scot/) including background on the project and how to navigate and contribute to the project.
 
 ### [the_od_bods](https://github.com/OpenDataScotland/the_od_bods)
+
 The original repository that was set up off the back of this project starting at [Code The City 23](https://codethecity.org/2021/06/13/3689/) where we collated open datasets across local authorities in Scotland.
 
 We now use this as our main repository for scripting toolsets we use to gather data for our website [opendata.scot](https://opendata.scot)
@@ -28,9 +30,10 @@ This repository holds the GitHub Actions workflow for the daily dump of our [Pla
 
 ## Contributions
 
-Contributions (big and small) are always welcome! Please read our [Contributor Guide](.github/CONTRIBUTING.md) and check out our [project board](https://github.com/orgs/OpenDataScotland/projects) to see what we're working on at the moment.
+Contributions (big and small) are always welcome! Please read our [Contributor Guide](https://github.com/OpenDataScotland/.github/blob/main/CONTRIBUTING.md) and check out our [project board](https://github.com/orgs/OpenDataScotland/projects) to see what we're working on at the moment.
 
 Not sure where to start or what to work on? Get in touch with us!
-* on Mastodon [@opendatascotland@mastodon.scot](https://mstdn.social/@opendatascotland@mastodon.scot)
+
+* on Mastodon [@opendatascotland@mastodon.scot](https://mastodon.scot/@opendatascotland)
 * on [LinkedIn](https://www.linkedin.com/company/opendatascotland)
 * on [Slack: Open Data Scotland](https://join.slack.com/t/opendatascotland/shared_invite/zt-yfcc64tg-xIF1cOxkWbKZqI8ZBPzkGg) #ods-website
